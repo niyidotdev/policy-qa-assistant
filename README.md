@@ -114,6 +114,8 @@ Please read these numbers with care:
 
 ## Known limitations
 
+See [WRITEUP.md](WRITEUP.md) for a fuller 1–2 page write-up covering observed failures during development, known limitations, and planned improvements.
+
 - The similarity threshold is a single number chosen empirically from a small set of questions. A
   vague in-scope question could still fall below it, and an out-of-scope question sharing policy
   vocabulary can pass it (relying on the LLM check and citation verification as the second line of
